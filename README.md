@@ -1,5 +1,7 @@
 # ml-platform-ops
 
+**Live site:** [https://gerardrecinto.github.io/ml-platform-ops/](https://gerardrecinto.github.io/ml-platform-ops/)
+
 [![CI](https://github.com/gerardrecinto/ml-platform-ops/actions/workflows/ci.yml/badge.svg)](https://github.com/gerardrecinto/ml-platform-ops/actions/workflows/ci.yml)
 
 How I would run an ML scoring platform on EKS: a Python scoring service, a model promotion gate that refuses a worse model, SLO burn-rate alerts with unit tests, Kubernetes manifests that survive a pod delete and a bad rollout, and Terraform for EKS and model storage.
